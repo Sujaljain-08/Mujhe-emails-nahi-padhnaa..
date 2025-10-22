@@ -1,0 +1,8 @@
+{
+    "dependencies": [
+        "requirements.txt"
+    ],
+    "graphs": {
+        "email_agent": "./agent/graph.py:app"
+    }
+}
